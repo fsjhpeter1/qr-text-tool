@@ -1,0 +1,20 @@
+{
+  "name": "qr-text-tool",
+  "version": "0.1.0",
+  "description": "Build QR code payload strings: Wi-Fi, vCard, mail, SMS, geo, phone.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "qr",
+    "wifi",
+    "vcard",
+    "payload"
+  ]
+}
